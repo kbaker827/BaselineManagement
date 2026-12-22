@@ -1,5 +1,3 @@
-[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
-
 This solution is built off GPRegistryParser found here: https://github.com/PowerShell/GPRegistryPolicyParser
 
 Upon Importing the Module BaselineManagement
